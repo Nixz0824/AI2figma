@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "releaseCandidate": "v0.5.0-alpha.1",
+  "route": "AI2figma_web",
+  "assets": [
+    {
+      "format": "svg",
+      "bytes": 5999,
+      "sha256": "d48900046b36eacb0267652b6c30a651db89756e0c55d8b129ee36683d479f38",
+      "path": "assets/readme/web-hero-en.svg"
+    },
+    {
+      "format": "svg",
+      "bytes": 6170,
+      "sha256": "47a778255794e446b2d5374272fc817e1d5b1071aaacf4ad92bc3b1943b91999",
+      "path": "assets/readme/web-hero-zh.svg"
+    },
+    {
+      "format": "svg",
+      "bytes": 3422,
+      "sha256": "563c101d8e2d7e34f9aca09477e2f2260d7ee4eec6d18c892470cfca3066f6e9",
+      "path": "assets/readme/web-evidence-loop-en.svg"
+    },
+    {
+      "format": "svg",
+      "bytes": 3730,
+      "sha256": "8142b6897024097e7e3ff4d403b9711a8c848666905cb14a7618a2e6d24a38e8",
+      "path": "assets/readme/web-evidence-loop-zh.svg"
+    },
+    {
+      "format": "png",
+      "bytes": 4296,
+      "sha256": "826a788391e5ce165ccee6a51e0072431beaa19295bd65167f3d09b08d42d1e2",
+      "path": "assets/readme/web-canary-before.png"
+    },
+    {
+      "format": "png",
+      "bytes": 4399,
+      "sha256": "48375b6e6c9af1b29232a7a50a3de3c140032585069d5e23689f3bdde164161c",
+      "path": "assets/readme/web-canary-edited.png"
+    },
+    {
+      "format": "png",
+      "bytes": 4296,
+      "sha256": "826a788391e5ce165ccee6a51e0072431beaa19295bd65167f3d09b08d42d1e2",
+      "path": "assets/readme/web-canary-restored.png"
+    }
+  ],
+  "nativeDemo": {
+    "provenance": "Self-owned minimal demo; direct native Figma 1x PNG exports; image files were copied byte-for-byte from verified private evidence.",
+    "sourceSvgSha256": "3f526f563dacd0e976328df0d5c3f7f7f87cc77fad7c211b99228219c687c782",
+    "canvas": {
+      "width": 360,
+      "height": 220
+    },
+    "beforeAndRestored": {
+      "bytes": 4296,
+      "sha256": "826a788391e5ce165ccee6a51e0072431beaa19295bd65167f3d09b08d42d1e2",
+      "byteIdentical": true
+    },
+    "modified": {
+      "bytes": 4399,
+      "sha256": "48375b6e6c9af1b29232a7a50a3de3c140032585069d5e23689f3bdde164161c",
+      "observedTextChange": "Editable text -> Editable text!"
+    },
+    "limits": [
+      "Not a customer design, third-party screenshot, holdout, or product-quality benchmark.",
+      "The file, page, and root identifiers are intentionally omitted.",
+      "The source SVG weight 600 versus Figma Text UI Bold mapping difference is recorded; no full source-style fidelity claim.",
+      "Edited review WAITING_FOR_REPAIR: one observed CONTENT_MISMATCH despite V1 MATCH. Restored review WAITING_FOR_USER_CHECK: zero findings, OBSERVED_MATCH, V1 MATCH; glyph remains NOT_COMPARABLE."
+    ]
+  }
+}

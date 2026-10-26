@@ -1,3 +1,25 @@
+# <a id="ai2figma-web-alpha-evidence-2026-10-26"></a>AI2figma Web v0.5.0-alpha.1：功能 Alpha 证据（2026-10-26）
+
+本预发布摘要记录有界的浏览器路线演练，不代表整体准确率、完整发布门禁结果、源码保真通过、生产稳定性或人类接受。AI2figma Web 可执行包和 Skill 仍位于[私有源码仓库](https://github.com/Nixz0824/AI2figma-source/tree/v0.5.0-alpha.1)。
+
+| 证据 | 记录结果 | 范围 |
+| --- | --- | --- |
+| Jeecg 功能示例 | 3,197 个变更像素全部位于预先声明的 4 个区域内，区域外为 0。 | 一个固定参考案例。 |
+| Hopps 功能示例 | 44,110 个精确 RGBA 变更像素全部位于预先声明的 QA-16、标题和边距 mask 内，之外为 0。Alpha 通道未变化。 | 一个固定参考案例。 |
+| L1 文字修改与恢复 | 两个指定案例恢复后的 Figma 原生 PNG 都与基线导出逐字节一致。 | 有界文字修改探针，不代表 L2/L3 证据。 |
+| 自有 B4 canary | 360 × 220；基线 4,296 字节，修改后 4,399 字节（“Editable text!”），恢复后 4,296 字节。基线与恢复图 SHA-256 相同（`826a788…d1e2`），RGBA 差异为 0。 | 一个自有 Figma 实时 canary；此仓库只公开这组原生证明图片。 |
+| 内容差异诊断 | 修改后的 canary 报告 `CONTENT_MISMATCH`、`BLOCKING`、`WAITING_FOR_REPAIR`，即使 V1 报告 `MATCH`。恢复后报告 0 项 findings，状态为 `WAITING_FOR_USER_CHECK`。 | 像素阈值单独未发现的文字变化被诊断出来；这不代表人类接受或源码保真通过。 |
+| 隔离安装与构建 | `npm ci` 安装 28 个 lockfile 包，lockfile 未变；首次构建、两个 CLI help 检查和 offline sample 均通过。 | 一次隔离安装演练，使用 Node 24 / npm 11。 |
+| Skill 打包检查 | `quick_validate` 和 8/8 项聚焦 Skill 文档检查通过。 | 仓库内 Skill 打包检查；另一次 fresh Agent 演练按预期仍为 `WAITING_FOR_REPAIR`。 |
+| canonical 源码发布门禁 | 10 月 26 日本地 `npm run verify` 通过：3,623 项测试 / 3,622 通过 / 1 项既有 skip / 0 失败；492 个套件；exit 0。 | 这是源码门禁，不是 GitHub CI 或产品使用证据。113,689 ms 的测试运行器用时不是产品绘制耗时。 |
+
+因再分发许可未知，此处不包含 Jeecg 与 Hopps 的来源/目标截图。公开图片仅为自有 B4 canary。小号文字、柔和阴影和长 base64 内容仍未解决或核验。不承诺任意图片都能像素级复刻。成功完成 L1 修改和恢复不代表 L2 内容变化时 Auto Layout 仍能适配，也不代表 L3 可复用组件或 token。
+
+## 早期指标与图表
+
+v0.4.10 及更早的完整指标、历史记录与图表素材接续保留在下方。旧版中英文指标文件也逐字节归档：[英文归档](METRICS-legacy-v0.4.10.md)与[中文归档](METRICS.zh-CN-legacy-v0.4.10.md)。
+
+---
 # AI2figma v0.4.10 指标与历史记录
 中文 | [English](METRICS.md)
 

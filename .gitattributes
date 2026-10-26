@@ -1,0 +1,9 @@
+# Preserve the pre-refresh working snapshots, including their recorded raw hashes.
+README-legacy.md -text whitespace=cr-at-eol
+README.zh-CN-legacy.md -text whitespace=cr-at-eol
+METRICS-legacy-v0.4.10.md -text whitespace=cr-at-eol
+METRICS.zh-CN-legacy-v0.4.10.md -text whitespace=cr-at-eol
+ROADMAP-legacy-2026-10-21.md -text whitespace=cr-at-eol
+
+# Keep the shared web-route image hashes stable on Windows and Linux.
+assets/readme/web-*.svg text eol=lf

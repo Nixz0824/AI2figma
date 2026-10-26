@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title desc">
+  <title id="title">以真实参考驱动的 Figma 网页复核闭环</title>
+  <desc id="desc">四个有界步骤：提供参考、定位页面和目标、执行限定修改、重新捕获实际 Figma 画布。未解决的差异会明确保留给设计师复核。</desc>
+  <rect width="1200" height="286" fill="#202832" rx="20"/>
+  <text x="52" y="52" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">可见、有限、可复核的闭环</text>
+  <path d="M144 118H1056" stroke="#697583" stroke-width="2"/>
+  <path d="m1052 111 12 7-12 7" fill="none" stroke="#AEB9C6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(70 94)">
+    <circle cx="42" cy="24" r="26" fill="#DDE7F8"/><text x="42" y="31" text-anchor="middle" fill="#203D83" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">01</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="24" font-weight="700">提供真实参考</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="19">截图或 Figma 页面</text>
+  </g>
+  <g transform="translate(350 94)">
+    <circle cx="42" cy="24" r="26" fill="#DDE7F8"/><text x="42" y="31" text-anchor="middle" fill="#203D83" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">02</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="24" font-weight="700">定位修改范围</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="19">页面、画框、区域与状态</text>
+  </g>
+  <g transform="translate(630 94)">
+    <circle cx="42" cy="24" r="26" fill="#F8E2DC"/><text x="42" y="31" text-anchor="middle" fill="#963E31" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">03</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="24" font-weight="700">执行有界修改</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="19">只改已核验的目标</text>
+  </g>
+  <g transform="translate(910 94)">
+    <circle cx="42" cy="24" r="26" fill="#DDE7F8"/><text x="42" y="31" text-anchor="middle" fill="#203D83" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">04</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="24" font-weight="700">重捕获并比较</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="19">保留差异与不确定性</text>
+  </g>
+  <path d="M1100 234H100" stroke="#3B4652" stroke-width="1"/>
+  <text x="52" y="264" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="18">诊断帮助设计师决策，不替代设计师验收。</text>
+</svg>

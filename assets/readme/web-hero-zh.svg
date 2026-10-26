@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">AI2figma Web：从真实界面参考到可继续编辑的 Figma 设计</title>
+  <desc id="desc">示意真实界面参考、Figma 原生图层和复核流程。图示用于说明流程；下方真实 Figma 导出来自自有最小演示。</desc>
+  <rect width="1200" height="390" fill="#F5F3EE"/>
+  <rect width="1200" height="8" fill="#2E59C7"/>
+  <path d="M64 58h44" stroke="#D45D4A" stroke-width="4"/>
+  <text x="122" y="64" fill="#596575" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="20" font-weight="700" letter-spacing="1.4">参考驱动的界面设计流程</text>
+  <text x="64" y="137" fill="#19232D" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="54" font-weight="750">AI2figma Web</text>
+  <text x="64" y="194" fill="#19232D" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="32" font-weight="650">把真实界面参考变成</text>
+  <text x="64" y="235" fill="#19232D" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="32" font-weight="650">可继续编辑的 Figma 设计。</text>
+  <text x="64" y="286" fill="#52606E" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="22">定位差异，限定修改范围，复验真实画布。</text>
+  <rect x="64" y="339" width="310" height="34" rx="17" fill="#E8EBF1"/>
+  <circle cx="84" cy="356" r="5" fill="#2E59C7"/>
+  <text x="100" y="363" fill="#243143" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="18" font-weight="650">Agent + ego lite + Figma Web</text>
+
+  <rect x="622" y="42" width="522" height="306" rx="22" fill="#FFFDF8" stroke="#D8D6CF" stroke-width="2"/>
+  <text x="650" y="77" fill="#596575" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="700" letter-spacing="1">参考 → 原生图层 → 复核</text>
+  <path d="M788 198h28M994 198h28" stroke="#8995A3" stroke-width="2.5"/>
+  <path d="m810 190 9 8-9 8M1016 190l9 8-9 8" fill="none" stroke="#8995A3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g id="reference-specimen" transform="translate(650 101)">
+    <text x="0" y="0" fill="#52606E" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="18" font-weight="700">参考界面</text>
+    <rect x="0" y="14" width="138" height="202" rx="10" fill="#F0F2F5" stroke="#C9CFD8"/>
+    <rect x="12" y="26" width="114" height="24" rx="4" fill="#DDE3EC"/>
+    <rect x="12" y="62" width="48" height="8" rx="4" fill="#9CA9B9"/>
+    <rect x="12" y="78" width="98" height="8" rx="4" fill="#C0C8D3"/>
+    <rect x="12" y="101" width="114" height="42" rx="6" fill="#FFFDF8" stroke="#D8D6CF"/>
+    <rect x="20" y="113" width="60" height="7" rx="3.5" fill="#B1BAC5"/>
+    <rect x="20" y="126" width="86" height="6" rx="3" fill="#D0D4DA"/>
+    <rect x="12" y="155" width="114" height="42" rx="6" fill="#DDE7F8"/>
+    <rect x="20" y="168" width="70" height="7" rx="3.5" fill="#2E59C7"/>
+    <rect x="20" y="181" width="92" height="6" rx="3" fill="#91A8D9"/>
+  </g>
+
+  <g id="figma-layer-specimen" transform="translate(824 101)">
+    <text x="0" y="0" fill="#52606E" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="18" font-weight="700">Figma 网页</text>
+    <rect x="0" y="14" width="170" height="202" rx="10" fill="#F8F8F6" stroke="#C9CFD8"/>
+    <rect x="0" y="14" width="170" height="23" rx="10" fill="#E8EBF1"/>
+    <circle cx="14" cy="25" r="3" fill="#D45D4A"/><circle cx="25" cy="25" r="3" fill="#D6B35A"/><circle cx="36" cy="25" r="3" fill="#47866B"/>
+    <rect x="12" y="48" width="146" height="155" rx="6" fill="#FFFDF8" stroke="#E0DED8"/>
+    <rect x="24" y="64" width="98" height="12" rx="4" fill="#273440"/>
+    <rect x="21" y="59" width="112" height="24" rx="3" fill="none" stroke="#2E59C7" stroke-width="2"/>
+    <rect x="17" y="55" width="7" height="7" fill="#FFFDF8" stroke="#2E59C7" stroke-width="2"/><rect x="130" y="55" width="7" height="7" fill="#FFFDF8" stroke="#2E59C7" stroke-width="2"/>
+    <rect x="21" y="92" width="112" height="7" rx="3.5" fill="#AAB4C1"/><rect x="21" y="107" width="86" height="7" rx="3.5" fill="#D2D6DC"/>
+    <rect x="21" y="126" width="112" height="34" rx="5" fill="#E5ECFA"/><rect x="30" y="139" width="66" height="7" rx="3.5" fill="#2E59C7"/>
+    <path d="M147 92h18M147 110h18M147 128h18" stroke="#9DA8B5" stroke-width="4" stroke-linecap="round"/><circle cx="151" cy="155" r="5" fill="#D45D4A"/>
+  </g>
+
+  <g id="review-specimen" transform="translate(1026 101)">
+    <text x="0" y="0" fill="#52606E" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="18" font-weight="700">复验记录</text>
+    <rect x="0" y="14" width="94" height="202" rx="10" fill="#F0F2F5" stroke="#C9CFD8"/>
+    <circle cx="43" cy="65" r="10" fill="none" stroke="#2E59C7" stroke-width="2.5"/>
+    <path d="m50 72 9 9" fill="none" stroke="#2E59C7" stroke-width="3" stroke-linecap="round"/>
+    <path d="M38 64h10M43 59v10" stroke="#D45D4A" stroke-width="2" stroke-linecap="round"/>
+    <text x="47" y="111" text-anchor="middle" fill="#243143" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="18" font-weight="700">捕获</text>
+    <text x="47" y="138" text-anchor="middle" fill="#52606E" font-family="-apple-system,BlinkMacSystemFont,'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif" font-size="17">比较</text>
+    <path d="M23 157h48" stroke="#C9CFD8" stroke-width="2"/>
+    <text x="47" y="183" text-anchor="middle" fill="#52606E" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="17">读回</text>
+  </g>
+</svg>

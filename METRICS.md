@@ -1,3 +1,25 @@
+# <a id="ai2figma-web-alpha-evidence-2026-10-26"></a>AI2figma Web v0.5.0-alpha.1: functional alpha evidence (2026-10-26)
+
+This pre-release summary records bounded browser-route exercises. It is not a general accuracy rate, full release-gate result, source-fidelity pass, production reliability claim, or human acceptance. AI2figma Web’s executable package and Skill remain in the [private source repository](https://github.com/Nixz0824/AI2figma-source/tree/v0.5.0-alpha.1).
+
+| Evidence | Recorded result | Scope |
+| --- | --- | --- |
+| Jeecg functional example | 3,197 changed pixels; all inside 4 predeclared regions; 0 outside. | One fixed reference case. |
+| Hopps functional example | 44,110 exact-RGBA changed pixels; all inside the predeclared QA-16, title, and gutter mask; 0 outside. Alpha was unchanged. | One fixed reference case. |
+| L1 text edit and restore | In each specified case, the native PNG after restore was byte-for-byte equal to the baseline export. | A bounded text edit probe, not L2/L3 evidence. |
+| Self-owned B4 canary | 360 × 220; baseline 4,296 bytes, edited 4,399 bytes (“Editable text!”), restored 4,296 bytes. Baseline and restored SHA-256 match (`826a788…d1e2`), with 0 RGBA differences. | One self-owned live Figma canary; the only native proof images published in this repository. |
+| Content diagnostic | The edited canary reported `CONTENT_MISMATCH`, `BLOCKING`, `WAITING_FOR_REPAIR` even though V1 reported `MATCH`. After restore, the report had 0 findings and state `WAITING_FOR_USER_CHECK`. | Diagnostics surfaced a text change that the pixel threshold alone did not flag; this is not human or source acceptance. |
+| Isolated package setup | `npm ci` installed 28 lockfile packages with no lockfile change; the first build, both CLI help checks, and offline sample passed. | One isolated install rehearsal using Node 24 / npm 11. |
+| Skill packaging | `quick_validate` and 8/8 focused Skill-document checks passed. | Repository-local Skill packaging check. A separate fresh Agent rehearsal correctly remained `WAITING_FOR_REPAIR`. |
+| Canonical source release gate | `npm run verify` passed locally on Oct 26: 3,623 tests / 3,622 passed / 1 existing skip / 0 failed; 492 suites; exit 0. | Source gate, not GitHub CI or product-use evidence. The 113,689 ms test-runner duration is not a product drawing time. |
+
+The Jeecg and Hopps source/target screenshots are not included because redistribution permission is unknown. The public images are limited to the self-owned B4 canary. Small text, soft shadows, and long base64 content remain unresolved or unverified. No arbitrary-image pixel-perfect guarantee is made. A successful L1 edit and restore does not establish L2 content-responsive Auto Layout or L3 reusable components and tokens.
+
+## Earlier metrics and charts
+
+The complete v0.4.10 and earlier metrics, historical records, and chart assets continue below. The previous English and Chinese metrics files are also preserved byte-for-byte as [English archive](METRICS-legacy-v0.4.10.md) and [中文归档](METRICS.zh-CN-legacy-v0.4.10.md).
+
+---
 # METRICS — AI2figma v0.4.10 — generic native content and layout correctness
 English | [简体中文](METRICS.zh-CN.md)
 

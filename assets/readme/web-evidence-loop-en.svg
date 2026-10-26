@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title desc">
+  <title id="title">A reference-led Figma Web review loop</title>
+  <desc id="desc">Four bounded steps: provide a reference, locate the page and target, make a scoped edit, and recapture the actual Figma canvas. Remaining differences stay explicit for a designer to review.</desc>
+  <rect width="1200" height="286" fill="#202832" rx="20"/>
+  <text x="52" y="52" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">A VISIBLE, BOUNDED LOOP</text>
+  <path d="M144 118H1056" stroke="#697583" stroke-width="2"/>
+  <path d="m1052 111 12 7-12 7" fill="none" stroke="#AEB9C6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(70 94)">
+    <circle cx="42" cy="24" r="26" fill="#DDE7F8"/><text x="42" y="31" text-anchor="middle" fill="#203D83" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">01</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="700">Give a reference</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19">A real screen or Figma page</text>
+  </g>
+  <g transform="translate(350 94)">
+    <circle cx="42" cy="24" r="26" fill="#DDE7F8"/><text x="42" y="31" text-anchor="middle" fill="#203D83" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">02</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="700">Locate the scope</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19">Page, root, region, and state</text>
+  </g>
+  <g transform="translate(630 94)">
+    <circle cx="42" cy="24" r="26" fill="#F8E2DC"/><text x="42" y="31" text-anchor="middle" fill="#963E31" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">03</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="700">Make a bounded edit</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19">Change only the verified target</text>
+  </g>
+  <g transform="translate(910 94)">
+    <circle cx="42" cy="24" r="26" fill="#DDE7F8"/><text x="42" y="31" text-anchor="middle" fill="#203D83" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" font-weight="700">04</text>
+    <text x="0" y="88" fill="#FFFDF8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="700">Capture and compare</text>
+    <text x="0" y="121" fill="#C4CDD7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19">Keep mismatches and uncertainty</text>
+  </g>
+  <path d="M1100 234H100" stroke="#3B4652" stroke-width="1"/>
+  <text x="52" y="264" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18">Diagnostics inform the designer; they do not replace acceptance.</text>
+</svg>
